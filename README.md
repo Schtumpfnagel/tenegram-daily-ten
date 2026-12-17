@@ -11,189 +11,189 @@ language:
   - yue
   - hak
   - nl
-  - it
   - fr
+  - it
+  - sv
   - pt
   - es
   - de
-  - sv
-  - tpi
-  - ja
   - bs
+  - ca
+  - hr
+  - ha
+  - is
   - ku
   - lv
-  - ln
+  - mk
+  - mg
   - nap
-  - ss
-  - ar
+  - sk
+  - sl
+  - tt
+  - tpi
+  - xh
+  - ak
+  - sq
+  - ay
+  - ba
+  - eu
   - be
+  - bg
+  - ny
+  - cv
   - eo
-  - ha
-  - he
+  - fo
+  - ff
+  - ka
+  - el
+  - gn
+  - ja
+  - ki
   - rw
   - la
+  - ln
   - lt
   - lua
+  - lg
+  - luo
   - lb
+  - nso
+  - no
+  - pap
   - ps
   - fa
   - pl
-  - ro
-  - ru
-  - sn
-  - cy
-  - xh
-  - af
-  - ak
-  - sq
-  - eu
-  - bg
-  - ca
-  - ckb
-  - ce
-  - cv
-  - cs
-  - da
-  - is
-  - ig
-  - kab
-  - kg
-  - nds
-  - mk
-  - mg
   - rom
+  - ro
+  - rm
+  - sn
+  - scn
+  - sw
+  - ss
+  - uk
+  - vec
+  - fy
+  - wo
+  - af
+  - am
+  - ar
+  - az
+  - bem
+  - ckb
+  - ee
+  - fi
+  - kl
+  - he
+  - hu
+  - ig
+  - ga
+  - rn
+  - kg
+  - lmo
+  - nds
+  - mt
+  - om
+  - ru
+  - gd
   - sr
   - crs
-  - sd
-  - sl
-  - tt
-  - ts
-  - tn
-  - fy
-  - zu
-  - am
-  - hy
-  - az
-  - bm
-  - bem
-  - ny
-  - hr
-  - et
-  - ee
-  - fo
-  - fi
-  - ff
-  - gl
-  - ka
-  - el
-  - kl
-  - gn
-  - hu
-  - ga
-  - ki
-  - rn
-  - lmo
-  - lg
-  - luo
-  - mt
-  - nso
-  - no
-  - om
-  - rm
-  - sg
-  - gd
-  - scn
-  - sk
   - so
-  - st
-  - sw
-  - ti
+  - tn
   - tr
-  - uk
-  - uz
-  - vec
-  - wo
-  - yo
-  - bal
-  - ba
-  - dv
-  - fj
-  - pap
   - tk
-  - as
-  - ay
+  - uz
+  - zu
+  - bm
+  - ce
+  - cs
+  - da
+  - dv
+  - et
+  - gl
+  - kab
   - sat
+  - sd
+  - st
   - tg
-  - tet
-  - bi
+  - te
+  - ti
+  - ts
+  - cy
+  - yo
+  - hy
+  - nah
+  - bal
+  - ht
   - kk
   - kok
-  - ne
-  - or
-  - te
-  - ur
-  - ml
-  - mi
-  - mr
-  - sm
-  - mni
-  - si
-  - to
-  - mai
-  - ht
-  - ko
-  - nah
   - qu
+  - sg
+  - tet
+  - yi
+  - as
+  - fj
+  - ml
+  - or
+  - mai
+  - mni
+  - mr
+  - ne
+  - si
+  - bi
+  - ur
+  - mi
+  - sm
   - ta
+  - bho
   - gu
+  - kn
   - ks
   - pa
-  - yi
-  - bho
-  - kn
-  - ug
+  - to
+  - ko
   - ky
+  - ug
   - bn
   - hi
   - doi
   - jv
   - ace
-  - mn
   - min
+  - mn
   - su
-  - ban
+  - bug
   - ilo
   - id
-  - bug
+  - ban
   - ceb
   - hil
   - ms
   - hmn
-  - war
   - wuu
   - tl
+  - war
   - nan
   - zh
   - vi
   - lo
   - km
   - my
-  - haw
-  - sco
-  - se
-  - mfe
   - ast
-  - br
-  - kea
-  - co
-  - pcm
+  - haw
+  - mfe
+  - se
   - oc
-  - skr
-  - zgh
+  - sco
   - ve
-  - sc
-  - shn
+  - kea
   - nr
+  - co
+  - skr
+  - sc
+  - zgh
+  - br
+  - pcm
+  - shn
   - th
   - dz
   - bo
@@ -230,9 +230,9 @@ A multilingual constrained-writing and factual micro-knowledge corpus from **[Te
 
 Every entry in **Tenegram Daily Ten** distills a verifiable historical event, scientific law, cognitive bias, mathematical theorem, etymology, idiom, classical quote, or open-ended daily question into **at most 10 body words** (`1 <= word_count <= 10`, validated by Tenegram's `Intl.Segmenter` word engine).
 
-## Corpus Snapshot (`v1.0.0` — 2026-12-17)
+## Corpus Snapshot (`v1.0.1` — 2026-12-17)
 
-* **Validated <=10-word entries:** `44,982`
+* **Validated <=10-word entries:** `45,475`
 * **Active languages:** `192` (including `13` right-to-left scripts; Serbian normalized to Latin script `sr-Latn`)
 * **Knowledge domains:** `17` / `17` editorial categories
 * **Mean length:** `9.28` body words per entry (hard ceiling: `10` words, `0` URLs, `0` emojis)
@@ -247,7 +247,7 @@ Every entry in **Tenegram Daily Ten** distills a verifiable historical event, sc
 
 ## Repository Structure
 
-* `data/daily_ten.jsonl` / `data/daily_ten.csv` — All `44,982` validated `<=10`-word entries with BCP-47 tags, word/character counts, category metadata, and canonical Tenegram URLs.
+* `data/daily_ten.jsonl` / `data/daily_ten.csv` — All `45,475` validated `<=10`-word entries with BCP-47 tags, word/character counts, category metadata, and canonical Tenegram URLs.
 * `data/categories.jsonl` / `data/categories.csv` — All `17` editorial knowledge domains, prompt specifications, and coverage counts.
 * `data/languages.jsonl` / `data/languages.csv` — Per-language statistics, autonyms, BCP-47 tags, RTL flags, and live [Tenegram Language Hub](https://www.tenegram.com/languages) URLs.
 
@@ -282,51 +282,51 @@ Every entry in **Tenegram Daily Ten** distills a verifiable historical event, sc
 | :--- | :--- | :--- | ---: | ---: |
 | `on_this_day` | **On This Day** | State ONE real, iconic historical event that happened on this exact month and day, starting with the year (e.g. '1969: Apollo 11 lands humans on the Moon.'). | 2,739 | 191 |
 | `born_today` | **Born Today** | State ONE notable historical or cultural figure born on this exact month and day, starting with their birth year (e.g. '1879: Albert Einstein, theoretical physicist, is born.'). | 2,790 | 192 |
-| `stoic_quote` | **Daily Stoic** | Share ONE authentic, verifiable short quote or faithful distillation from Marcus Aurelius, Seneca, or Epictetus (include attribution if words allow, e.g. 'Waste no more time arguing. Be good. — Aurelius'). Never invent fake quotes. | 2,711 | 188 |
-| `classic_lines` | **Classic Lines** | Share ONE authentic, famous short line or aphorism from public-domain world literature (e.g. Oscar Wilde, Mark Twain, Shakespeare, Jane Austen, Tolstoy, Emerson, Goethe, Cervantes). Never fabricate quotes. | 2,794 | 192 |
+| `stoic_quote` | **Daily Stoic** | Share ONE authentic, verifiable short quote or faithful distillation from Marcus Aurelius, Seneca, or Epictetus (include attribution if words allow, e.g. 'Waste no more time arguing. Be good. — Aurelius'). Never invent fake quotes. | 2,713 | 188 |
+| `classic_lines` | **Classic Lines** | Share ONE authentic, famous short line or aphorism from public-domain world literature (e.g. Oscar Wilde, Mark Twain, Shakespeare, Jane Austen, Tolstoy, Emerson, Goethe, Cervantes). Never fabricate quotes. | 2,797 | 192 |
 | `sky_today` | **Sky & Cosmos** | Share ONE crisp, verifiable astronomy, planetary, or current moon-phase observation/fact for today. | 2,757 | 190 |
-| `word_daily` | **Word of the Day** | Present ONE evocative, underused real word in the target language followed by a colon and its crisp meaning (e.g. 'Sonder: realizing every passerby lives a vivid life.'). | 2,769 | 191 |
-| `etymology` | **Word Origins** | Reveal ONE true, surprising etymological origin of a familiar word (e.g. 'Salary comes from Latin salarium: Roman soldiers\' salt money.'). | 2,731 | 189 |
-| `idiom_daily` | **Daily Idiom** | Share ONE vivid, authentic idiom or proverb in the target language and its concise meaning or origin. | 2,759 | 191 |
-| `latin_ten` | **Daily Latin** | Present ONE authentic classical Latin maxim or motto followed by an em-dash and its crisp translation in the target language (e.g. 'Amor fati — love of one\'s fate.'). | 2,725 | 192 |
-| `science_ten` | **Daily Science** | Share ONE counterintuitive, 100% verifiable fact from physics, chemistry, or human biology. Zero myths. | 2,740 | 190 |
-| `nature_ten` | **Natural World** | Share ONE specific, verifiable fact about wildlife, trees, oceans, or geology (e.g. 'Octopuses have three hearts and copper-based blue blood.'). | 2,737 | 191 |
-| `math_ten` | **Numbers & Logic** | Share ONE crisp, true mathematical, prime-number, geometry, or probability fact/paradox (e.g. '23 people give a 50% chance of shared birthdays.'). | 2,754 | 192 |
-| `psychology_ten` | **Human Mind** | Explain ONE named, empirically established cognitive bias or psychological effect in plain words (e.g. 'Zeigarnik effect: unfinished tasks stay sharpest in memory.'). | 2,406 | 187 |
-| `economics_ten` | **Market Laws** | Explain ONE real economic law, incentive principle, or famous financial-history fact (e.g. 'Goodhart\'s Law: when a measure becomes target, it fails.'). | 2,406 | 190 |
-| `architecture_ten` | **Built World** | Share ONE verifiable fact about a landmark building, architectural term, or structural engineering marvel (e.g. 'Rome\'s Pantheon dome remains the largest unreinforced concrete dome.'). | 2,388 | 187 |
-| `kitchen_ten` | **Kitchen Science** | Share ONE concrete, actionable cooking technique or food-chemistry truth that improves home cooking (e.g. 'Dry meat surfaces thoroughly; moisture steams instead of browning.'). | 2,388 | 188 |
-| `daily_question` | **Daily Question** | Ask ONE thought-provoking, relatable, open-ended question that invites concrete 10-word replies from everyday readers. | 2,388 | 186 |
+| `word_daily` | **Word of the Day** | Present ONE evocative, underused real word in the target language followed by a colon and its crisp meaning (e.g. 'Sonder: realizing every passerby lives a vivid life.'). | 2,771 | 191 |
+| `etymology` | **Word Origins** | Reveal ONE true, surprising etymological origin of a familiar word (e.g. 'Salary comes from Latin salarium: Roman soldiers\' salt money.'). | 2,736 | 189 |
+| `idiom_daily` | **Daily Idiom** | Share ONE vivid, authentic idiom or proverb in the target language and its concise meaning or origin. | 2,764 | 191 |
+| `latin_ten` | **Daily Latin** | Present ONE authentic classical Latin maxim or motto followed by an em-dash and its crisp translation in the target language (e.g. 'Amor fati — love of one\'s fate.'). | 2,731 | 192 |
+| `science_ten` | **Daily Science** | Share ONE counterintuitive, 100% verifiable fact from physics, chemistry, or human biology. Zero myths. | 2,746 | 190 |
+| `nature_ten` | **Natural World** | Share ONE specific, verifiable fact about wildlife, trees, oceans, or geology (e.g. 'Octopuses have three hearts and copper-based blue blood.'). | 2,743 | 191 |
+| `math_ten` | **Numbers & Logic** | Share ONE crisp, true mathematical, prime-number, geometry, or probability fact/paradox (e.g. '23 people give a 50% chance of shared birthdays.'). | 2,760 | 192 |
+| `psychology_ten` | **Human Mind** | Explain ONE named, empirically established cognitive bias or psychological effect in plain words (e.g. 'Zeigarnik effect: unfinished tasks stay sharpest in memory.'). | 2,492 | 187 |
+| `economics_ten` | **Market Laws** | Explain ONE real economic law, incentive principle, or famous financial-history fact (e.g. 'Goodhart\'s Law: when a measure becomes target, it fails.'). | 2,495 | 190 |
+| `architecture_ten` | **Built World** | Share ONE verifiable fact about a landmark building, architectural term, or structural engineering marvel (e.g. 'Rome\'s Pantheon dome remains the largest unreinforced concrete dome.'). | 2,483 | 187 |
+| `kitchen_ten` | **Kitchen Science** | Share ONE concrete, actionable cooking technique or food-chemistry truth that improves home cooking (e.g. 'Dry meat surfaces thoroughly; moisture steams instead of browning.'). | 2,481 | 188 |
+| `daily_question` | **Daily Question** | Ask ONE thought-provoking, relatable, open-ended question that invites concrete 10-word replies from everyday readers. | 2,477 | 186 |
 
 ## Top Languages Preview
 
 | Code | BCP-47 | Language | Autonym | RTL | Entries | Categories | Live Hub |
 | :--- | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
-| `yue` | `yue` | Cantonese | 粵語 | No | 452 | 17 | [Hub](https://www.tenegram.com/languages/yue) |
-| `hak` | `hak` | Hakka | 客家語 | No | 452 | 17 | [Hub](https://www.tenegram.com/languages/hak) |
-| `nl` | `nl` | Dutch | Nederlands | No | 305 | 17 | [Hub](https://www.tenegram.com/languages/nl) |
-| `it` | `it` | Italian | Italiano | No | 304 | 17 | [Hub](https://www.tenegram.com/languages/it) |
-| `fr` | `fr` | French | Français | No | 303 | 17 | [Hub](https://www.tenegram.com/languages/fr) |
-| `pt` | `pt` | Portuguese | Português | No | 302 | 17 | [Hub](https://www.tenegram.com/languages/pt) |
-| `es` | `es` | Spanish | Español | No | 302 | 17 | [Hub](https://www.tenegram.com/languages/es) |
-| `de` | `de` | German | Deutsch | No | 301 | 17 | [Hub](https://www.tenegram.com/languages/de) |
-| `sv` | `sv` | Swedish | Svenska | No | 301 | 17 | [Hub](https://www.tenegram.com/languages/sv) |
-| `en` | `en` | English | English | No | 295 | 17 | [Hub](https://www.tenegram.com/languages/en) |
+| `yue` | `yue` | Cantonese | 粵語 | No | 457 | 17 | [Hub](https://www.tenegram.com/languages/yue) |
+| `hak` | `hak` | Hakka | 客家語 | No | 455 | 17 | [Hub](https://www.tenegram.com/languages/hak) |
+| `nl` | `nl` | Dutch | Nederlands | No | 307 | 17 | [Hub](https://www.tenegram.com/languages/nl) |
+| `fr` | `fr` | French | Français | No | 306 | 17 | [Hub](https://www.tenegram.com/languages/fr) |
+| `it` | `it` | Italian | Italiano | No | 305 | 17 | [Hub](https://www.tenegram.com/languages/it) |
+| `sv` | `sv` | Swedish | Svenska | No | 305 | 17 | [Hub](https://www.tenegram.com/languages/sv) |
+| `pt` | `pt` | Portuguese | Português | No | 304 | 17 | [Hub](https://www.tenegram.com/languages/pt) |
+| `es` | `es` | Spanish | Español | No | 304 | 17 | [Hub](https://www.tenegram.com/languages/es) |
+| `de` | `de` | German | Deutsch | No | 303 | 17 | [Hub](https://www.tenegram.com/languages/de) |
+| `en` | `en` | English | English | No | 301 | 17 | [Hub](https://www.tenegram.com/languages/en) |
+| `bs` | `bs` | Bosnian | Bosanski | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/bs) |
+| `ca` | `ca` | Catalan | Català | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/ca) |
+| `hr` | `hr` | Croatian | Hrvatski | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/hr) |
+| `ha` | `ha` | Hausa | Hausa | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/ha) |
+| `is` | `is` | Icelandic | Íslenska | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/is) |
+| `ku` | `ku` | Kurdish | Kurdî | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/ku) |
+| `lv` | `lv` | Latvian | Latviešu | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/lv) |
+| `mk` | `mk` | Macedonian | Македонски | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/mk) |
+| `mg` | `mg` | Malagasy | Malagasy | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/mg) |
+| `nap` | `nap` | Neapolitan | Napulitano | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/nap) |
+| `sk` | `sk` | Slovak | Slovenčina | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/sk) |
+| `sl` | `sl` | Slovenian | Slovenščina | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/sl) |
+| `tt` | `tt` | Tatar | Татарча | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/tt) |
 | `tpi` | `tpi` | Tok Pisin | Tok Pisin | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/tpi) |
-| `ja` | `ja` | Japanese | 日本語 | No | 254 | 17 | [Hub](https://www.tenegram.com/languages/ja) |
-| `bs` | `bs` | Bosnian | Bosanski | No | 253 | 17 | [Hub](https://www.tenegram.com/languages/bs) |
-| `ku` | `ku` | Kurdish | Kurdî | No | 253 | 17 | [Hub](https://www.tenegram.com/languages/ku) |
-| `lv` | `lv` | Latvian | Latviešu | No | 253 | 17 | [Hub](https://www.tenegram.com/languages/lv) |
-| `ln` | `ln` | Lingala | Lingála | No | 253 | 17 | [Hub](https://www.tenegram.com/languages/ln) |
-| `nap` | `nap` | Neapolitan | Napulitano | No | 253 | 17 | [Hub](https://www.tenegram.com/languages/nap) |
-| `ss` | `ss` | Swati | SiSwati | No | 253 | 17 | [Hub](https://www.tenegram.com/languages/ss) |
-| `ar` | `ar` | Arabic | العربية | Yes | 252 | 17 | [Hub](https://www.tenegram.com/languages/ar) |
-| `be` | `be` | Belarusian | Беларуская | No | 252 | 17 | [Hub](https://www.tenegram.com/languages/be) |
-| `eo` | `eo` | Esperanto | Esperanto | No | 252 | 17 | [Hub](https://www.tenegram.com/languages/eo) |
-| `ha` | `ha` | Hausa | Hausa | No | 252 | 17 | [Hub](https://www.tenegram.com/languages/ha) |
-| `he` | `he` | Hebrew | עברית | Yes | 252 | 17 | [Hub](https://www.tenegram.com/languages/he) |
-| `rw` | `rw` | Kinyarwanda | Kinyarwanda | No | 252 | 17 | [Hub](https://www.tenegram.com/languages/rw) |
-| `la` | `la` | Latin | Latina | No | 252 | 17 | [Hub](https://www.tenegram.com/languages/la) |
+| `xh` | `xh` | Xhosa | isiXhosa | No | 255 | 17 | [Hub](https://www.tenegram.com/languages/xh) |
 
 Full language directory: [`https://www.tenegram.com/languages`](https://www.tenegram.com/languages)
 
@@ -337,7 +337,7 @@ Full language directory: [`https://www.tenegram.com/languages`](https://www.tene
   author       = {Bergstr{\"o}m, Mattias},
   title        = {{Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus}},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   publisher    = {Tenegram},
   url          = {https://www.tenegram.com}
 }

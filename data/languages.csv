@@ -1,193 +1,193 @@
 lang_code,bcp47,language_en,language_native,rtl,entry_count,category_count,language_hub_url
-yue,yue,Cantonese,粵語,False,452,17,https://www.tenegram.com/languages/yue
-hak,hak,Hakka,客家語,False,452,17,https://www.tenegram.com/languages/hak
-nl,nl,Dutch,Nederlands,False,305,17,https://www.tenegram.com/languages/nl
-it,it,Italian,Italiano,False,304,17,https://www.tenegram.com/languages/it
-fr,fr,French,Français,False,303,17,https://www.tenegram.com/languages/fr
-pt,pt,Portuguese,Português,False,302,17,https://www.tenegram.com/languages/pt
-es,es,Spanish,Español,False,302,17,https://www.tenegram.com/languages/es
-de,de,German,Deutsch,False,301,17,https://www.tenegram.com/languages/de
-sv,sv,Swedish,Svenska,False,301,17,https://www.tenegram.com/languages/sv
-en,en,English,English,False,295,17,https://www.tenegram.com/languages/en
+yue,yue,Cantonese,粵語,False,457,17,https://www.tenegram.com/languages/yue
+hak,hak,Hakka,客家語,False,455,17,https://www.tenegram.com/languages/hak
+nl,nl,Dutch,Nederlands,False,307,17,https://www.tenegram.com/languages/nl
+fr,fr,French,Français,False,306,17,https://www.tenegram.com/languages/fr
+it,it,Italian,Italiano,False,305,17,https://www.tenegram.com/languages/it
+sv,sv,Swedish,Svenska,False,305,17,https://www.tenegram.com/languages/sv
+pt,pt,Portuguese,Português,False,304,17,https://www.tenegram.com/languages/pt
+es,es,Spanish,Español,False,304,17,https://www.tenegram.com/languages/es
+de,de,German,Deutsch,False,303,17,https://www.tenegram.com/languages/de
+en,en,English,English,False,301,17,https://www.tenegram.com/languages/en
+bs,bs,Bosnian,Bosanski,False,255,17,https://www.tenegram.com/languages/bs
+ca,ca,Catalan,Català,False,255,17,https://www.tenegram.com/languages/ca
+hr,hr,Croatian,Hrvatski,False,255,17,https://www.tenegram.com/languages/hr
+ha,ha,Hausa,Hausa,False,255,17,https://www.tenegram.com/languages/ha
+is,is,Icelandic,Íslenska,False,255,17,https://www.tenegram.com/languages/is
+ku,ku,Kurdish,Kurdî,False,255,17,https://www.tenegram.com/languages/ku
+lv,lv,Latvian,Latviešu,False,255,17,https://www.tenegram.com/languages/lv
+mk,mk,Macedonian,Македонски,False,255,17,https://www.tenegram.com/languages/mk
+mg,mg,Malagasy,Malagasy,False,255,17,https://www.tenegram.com/languages/mg
+nap,nap,Neapolitan,Napulitano,False,255,17,https://www.tenegram.com/languages/nap
+sk,sk,Slovak,Slovenčina,False,255,17,https://www.tenegram.com/languages/sk
+sl,sl,Slovenian,Slovenščina,False,255,17,https://www.tenegram.com/languages/sl
+tt,tt,Tatar,Татарча,False,255,17,https://www.tenegram.com/languages/tt
 tpi,tpi,Tok Pisin,Tok Pisin,False,255,17,https://www.tenegram.com/languages/tpi
+xh,xh,Xhosa,isiXhosa,False,255,17,https://www.tenegram.com/languages/xh
+ak,ak,Akan,Akan,False,254,17,https://www.tenegram.com/languages/ak
+sq,sq,Albanian,Shqip,False,254,17,https://www.tenegram.com/languages/sq
+ay,ay,Aymara,Aymar aru,False,254,17,https://www.tenegram.com/languages/ay
+ba,ba,Bashkir,Башҡортса,False,254,17,https://www.tenegram.com/languages/ba
+eu,eu,Basque,Euskara,False,254,17,https://www.tenegram.com/languages/eu
+be,be,Belarusian,Беларуская,False,254,17,https://www.tenegram.com/languages/be
+bg,bg,Bulgarian,Български,False,254,17,https://www.tenegram.com/languages/bg
+ny,ny,Chichewa,Chichewa,False,254,17,https://www.tenegram.com/languages/ny
+cv,cv,Chuvash,Чӑвашла,False,254,17,https://www.tenegram.com/languages/cv
+eo,eo,Esperanto,Esperanto,False,254,17,https://www.tenegram.com/languages/eo
+fo,fo,Faroese,Føroyskt,False,254,17,https://www.tenegram.com/languages/fo
+ff,ff,Fula,Fulfulde,False,254,17,https://www.tenegram.com/languages/ff
+ka,ka,Georgian,ქართული,False,254,17,https://www.tenegram.com/languages/ka
+el,el,Greek,Ελληνικά,False,254,17,https://www.tenegram.com/languages/el
+gn,gn,Guarani,Avañe'ẽ,False,254,17,https://www.tenegram.com/languages/gn
 ja,ja,Japanese,日本語,False,254,17,https://www.tenegram.com/languages/ja
-bs,bs,Bosnian,Bosanski,False,253,17,https://www.tenegram.com/languages/bs
-ku,ku,Kurdish,Kurdî,False,253,17,https://www.tenegram.com/languages/ku
-lv,lv,Latvian,Latviešu,False,253,17,https://www.tenegram.com/languages/lv
-ln,ln,Lingala,Lingála,False,253,17,https://www.tenegram.com/languages/ln
-nap,nap,Neapolitan,Napulitano,False,253,17,https://www.tenegram.com/languages/nap
-ss,ss,Swati,SiSwati,False,253,17,https://www.tenegram.com/languages/ss
-ar,ar,Arabic,العربية,True,252,17,https://www.tenegram.com/languages/ar
-be,be,Belarusian,Беларуская,False,252,17,https://www.tenegram.com/languages/be
-eo,eo,Esperanto,Esperanto,False,252,17,https://www.tenegram.com/languages/eo
-ha,ha,Hausa,Hausa,False,252,17,https://www.tenegram.com/languages/ha
-he,he,Hebrew,עברית,True,252,17,https://www.tenegram.com/languages/he
-rw,rw,Kinyarwanda,Kinyarwanda,False,252,17,https://www.tenegram.com/languages/rw
-la,la,Latin,Latina,False,252,17,https://www.tenegram.com/languages/la
-lt,lt,Lithuanian,Lietuvių,False,252,17,https://www.tenegram.com/languages/lt
-lua,lua,Luba-Kasai,Tshiluba,False,252,17,https://www.tenegram.com/languages/lua
-lb,lb,Luxembourgish,Lëtzebuergesch,False,252,17,https://www.tenegram.com/languages/lb
-ps,ps,Pashto,پښتو,True,252,17,https://www.tenegram.com/languages/ps
-fa,fa,Persian,فارسی,True,252,17,https://www.tenegram.com/languages/fa
-pl,pl,Polish,Polski,False,252,17,https://www.tenegram.com/languages/pl
-ro,ro,Romanian,Română,False,252,17,https://www.tenegram.com/languages/ro
-ru,ru,Russian,Русский,False,252,17,https://www.tenegram.com/languages/ru
-sn,sn,Shona,chiShona,False,252,17,https://www.tenegram.com/languages/sn
+ki,ki,Kikuyu,Gĩkũyũ,False,254,17,https://www.tenegram.com/languages/ki
+rw,rw,Kinyarwanda,Kinyarwanda,False,254,17,https://www.tenegram.com/languages/rw
+la,la,Latin,Latina,False,254,17,https://www.tenegram.com/languages/la
+ln,ln,Lingala,Lingála,False,254,17,https://www.tenegram.com/languages/ln
+lt,lt,Lithuanian,Lietuvių,False,254,17,https://www.tenegram.com/languages/lt
+lua,lua,Luba-Kasai,Tshiluba,False,254,17,https://www.tenegram.com/languages/lua
+lg,lg,Luganda,Luganda,False,254,17,https://www.tenegram.com/languages/lg
+luo,luo,Luo,Dholuo,False,254,17,https://www.tenegram.com/languages/luo
+lb,lb,Luxembourgish,Lëtzebuergesch,False,254,17,https://www.tenegram.com/languages/lb
+nso,nso,Northern Sotho,Sesotho sa Leboa,False,254,17,https://www.tenegram.com/languages/nso
+no,no,Norwegian,Norsk,False,254,17,https://www.tenegram.com/languages/no
+pap,pap,Papiamento,Papiamentu,False,254,17,https://www.tenegram.com/languages/pap
+ps,ps,Pashto,پښتو,True,254,17,https://www.tenegram.com/languages/ps
+fa,fa,Persian,فارسی,True,254,17,https://www.tenegram.com/languages/fa
+pl,pl,Polish,Polski,False,254,17,https://www.tenegram.com/languages/pl
+rom,rom,Romani,Romani čhib,False,254,17,https://www.tenegram.com/languages/rom
+ro,ro,Romanian,Română,False,254,17,https://www.tenegram.com/languages/ro
+rm,rm,Romansh,Rumantsch,False,254,17,https://www.tenegram.com/languages/rm
+sn,sn,Shona,chiShona,False,254,17,https://www.tenegram.com/languages/sn
+scn,scn,Sicilian,Sicilianu,False,254,17,https://www.tenegram.com/languages/scn
+sw,sw,Swahili,Kiswahili,False,254,17,https://www.tenegram.com/languages/sw
+ss,ss,Swati,SiSwati,False,254,17,https://www.tenegram.com/languages/ss
+uk,uk,Ukrainian,Українська,False,254,17,https://www.tenegram.com/languages/uk
+vec,vec,Venetian,Vèneto,False,254,17,https://www.tenegram.com/languages/vec
+fy,fy,Western Frisian,Frysk,False,254,17,https://www.tenegram.com/languages/fy
+wo,wo,Wolof,Wolof,False,254,17,https://www.tenegram.com/languages/wo
+af,af,Afrikaans,Afrikaans,False,253,17,https://www.tenegram.com/languages/af
+am,am,Amharic,አማርኛ,False,253,17,https://www.tenegram.com/languages/am
+ar,ar,Arabic,العربية,True,253,17,https://www.tenegram.com/languages/ar
+az,az,Azerbaijani,Azərbaycanca,False,253,17,https://www.tenegram.com/languages/az
+bem,bem,Bemba,Ichibemba,False,253,17,https://www.tenegram.com/languages/bem
+ckb,ckb,Central Kurdish,کوردیی ناوەندی,True,253,17,https://www.tenegram.com/languages/ckb
+ee,ee,Ewe,Eʋegbe,False,253,17,https://www.tenegram.com/languages/ee
+fi,fi,Finnish,Suomi,False,253,17,https://www.tenegram.com/languages/fi
+kl,kl,Greenlandic,Kalaallisut,False,253,17,https://www.tenegram.com/languages/kl
+he,he,Hebrew,עברית,True,253,17,https://www.tenegram.com/languages/he
+hu,hu,Hungarian,Magyar,False,253,17,https://www.tenegram.com/languages/hu
+ig,ig,Igbo,Igbo,False,253,17,https://www.tenegram.com/languages/ig
+ga,ga,Irish,Gaeilge,False,253,17,https://www.tenegram.com/languages/ga
+rn,rn,Kirundi,Ikirundi,False,253,17,https://www.tenegram.com/languages/rn
+kg,kg,Kongo,Kikongo,False,253,17,https://www.tenegram.com/languages/kg
+lmo,lmo,Lombard,Lombard,False,253,17,https://www.tenegram.com/languages/lmo
+nds,nds,Low German,Plattdüütsch,False,253,17,https://www.tenegram.com/languages/nds
+mt,mt,Maltese,Malti,False,253,17,https://www.tenegram.com/languages/mt
+om,om,Oromo,Afaan Oromoo,False,253,17,https://www.tenegram.com/languages/om
+ru,ru,Russian,Русский,False,253,17,https://www.tenegram.com/languages/ru
+gd,gd,Scottish Gaelic,Gàidhlig,False,253,17,https://www.tenegram.com/languages/gd
+sr,sr-Latn,Serbian,Srpski,False,253,17,https://www.tenegram.com/languages/sr
+crs,crs,Seychellois Creole,Seselwa,False,253,17,https://www.tenegram.com/languages/crs
+so,so,Somali,Soomaali,False,253,17,https://www.tenegram.com/languages/so
+tn,tn,Tswana,Setswana,False,253,17,https://www.tenegram.com/languages/tn
+tr,tr,Turkish,Türkçe,False,253,17,https://www.tenegram.com/languages/tr
+tk,tk,Turkmen,Türkmençe,False,253,17,https://www.tenegram.com/languages/tk
+uz,uz,Uzbek,Oʻzbekcha,False,253,17,https://www.tenegram.com/languages/uz
+zu,zu,Zulu,isiZulu,False,253,17,https://www.tenegram.com/languages/zu
+bm,bm,Bambara,Bamanankan,False,252,17,https://www.tenegram.com/languages/bm
+ce,ce,Chechen,Нохчийн,False,252,17,https://www.tenegram.com/languages/ce
+cs,cs,Czech,Čeština,False,252,17,https://www.tenegram.com/languages/cs
+da,da,Danish,Dansk,False,252,17,https://www.tenegram.com/languages/da
+dv,dv,Dhivehi,ދިވެހި,True,252,17,https://www.tenegram.com/languages/dv
+et,et,Estonian,Eesti,False,252,17,https://www.tenegram.com/languages/et
+gl,gl,Galician,Galego,False,252,17,https://www.tenegram.com/languages/gl
+kab,kab,Kabyle,Taqbaylit,False,252,17,https://www.tenegram.com/languages/kab
+sat,sat,Santali,ᱥᱟᱱᱛᱟᱲᱤ,False,252,17,https://www.tenegram.com/languages/sat
+sd,sd,Sindhi,سنڌي,True,252,17,https://www.tenegram.com/languages/sd
+st,st,Southern Sotho,Sesotho,False,252,17,https://www.tenegram.com/languages/st
+tg,tg,Tajik,Тоҷикӣ,False,252,17,https://www.tenegram.com/languages/tg
+te,te,Telugu,తెలుగు,False,252,17,https://www.tenegram.com/languages/te
+ti,ti,Tigrinya,ትግርኛ,False,252,17,https://www.tenegram.com/languages/ti
+ts,ts,Tsonga,Xitsonga,False,252,17,https://www.tenegram.com/languages/ts
 cy,cy,Welsh,Cymraeg,False,252,17,https://www.tenegram.com/languages/cy
-xh,xh,Xhosa,isiXhosa,False,252,17,https://www.tenegram.com/languages/xh
-af,af,Afrikaans,Afrikaans,False,251,17,https://www.tenegram.com/languages/af
-ak,ak,Akan,Akan,False,251,17,https://www.tenegram.com/languages/ak
-sq,sq,Albanian,Shqip,False,251,17,https://www.tenegram.com/languages/sq
-eu,eu,Basque,Euskara,False,251,17,https://www.tenegram.com/languages/eu
-bg,bg,Bulgarian,Български,False,251,17,https://www.tenegram.com/languages/bg
-ca,ca,Catalan,Català,False,251,17,https://www.tenegram.com/languages/ca
-ckb,ckb,Central Kurdish,کوردیی ناوەندی,True,251,17,https://www.tenegram.com/languages/ckb
-ce,ce,Chechen,Нохчийн,False,251,17,https://www.tenegram.com/languages/ce
-cv,cv,Chuvash,Чӑвашла,False,251,17,https://www.tenegram.com/languages/cv
-cs,cs,Czech,Čeština,False,251,17,https://www.tenegram.com/languages/cs
-da,da,Danish,Dansk,False,251,17,https://www.tenegram.com/languages/da
-is,is,Icelandic,Íslenska,False,251,17,https://www.tenegram.com/languages/is
-ig,ig,Igbo,Igbo,False,251,17,https://www.tenegram.com/languages/ig
-kab,kab,Kabyle,Taqbaylit,False,251,17,https://www.tenegram.com/languages/kab
-kg,kg,Kongo,Kikongo,False,251,17,https://www.tenegram.com/languages/kg
-nds,nds,Low German,Plattdüütsch,False,251,17,https://www.tenegram.com/languages/nds
-mk,mk,Macedonian,Македонски,False,251,17,https://www.tenegram.com/languages/mk
-mg,mg,Malagasy,Malagasy,False,251,17,https://www.tenegram.com/languages/mg
-rom,rom,Romani,Romani čhib,False,251,17,https://www.tenegram.com/languages/rom
-sr,sr-Latn,Serbian,Srpski,False,251,17,https://www.tenegram.com/languages/sr
-crs,crs,Seychellois Creole,Seselwa,False,251,17,https://www.tenegram.com/languages/crs
-sd,sd,Sindhi,سنڌي,True,251,17,https://www.tenegram.com/languages/sd
-sl,sl,Slovenian,Slovenščina,False,251,17,https://www.tenegram.com/languages/sl
-tt,tt,Tatar,Татарча,False,251,17,https://www.tenegram.com/languages/tt
-ts,ts,Tsonga,Xitsonga,False,251,17,https://www.tenegram.com/languages/ts
-tn,tn,Tswana,Setswana,False,251,17,https://www.tenegram.com/languages/tn
-fy,fy,Western Frisian,Frysk,False,251,17,https://www.tenegram.com/languages/fy
-zu,zu,Zulu,isiZulu,False,251,17,https://www.tenegram.com/languages/zu
-am,am,Amharic,አማርኛ,False,250,17,https://www.tenegram.com/languages/am
-hy,hy,Armenian,Հայերեն,False,250,17,https://www.tenegram.com/languages/hy
-az,az,Azerbaijani,Azərbaycanca,False,250,17,https://www.tenegram.com/languages/az
-bm,bm,Bambara,Bamanankan,False,250,17,https://www.tenegram.com/languages/bm
-bem,bem,Bemba,Ichibemba,False,250,17,https://www.tenegram.com/languages/bem
-ny,ny,Chichewa,Chichewa,False,250,17,https://www.tenegram.com/languages/ny
-hr,hr,Croatian,Hrvatski,False,250,17,https://www.tenegram.com/languages/hr
-et,et,Estonian,Eesti,False,250,17,https://www.tenegram.com/languages/et
-ee,ee,Ewe,Eʋegbe,False,250,17,https://www.tenegram.com/languages/ee
-fo,fo,Faroese,Føroyskt,False,250,17,https://www.tenegram.com/languages/fo
-fi,fi,Finnish,Suomi,False,250,17,https://www.tenegram.com/languages/fi
-ff,ff,Fula,Fulfulde,False,250,17,https://www.tenegram.com/languages/ff
-gl,gl,Galician,Galego,False,250,17,https://www.tenegram.com/languages/gl
-ka,ka,Georgian,ქართული,False,250,17,https://www.tenegram.com/languages/ka
-el,el,Greek,Ελληνικά,False,250,17,https://www.tenegram.com/languages/el
-kl,kl,Greenlandic,Kalaallisut,False,250,17,https://www.tenegram.com/languages/kl
-gn,gn,Guarani,Avañe'ẽ,False,250,17,https://www.tenegram.com/languages/gn
-hu,hu,Hungarian,Magyar,False,250,17,https://www.tenegram.com/languages/hu
-ga,ga,Irish,Gaeilge,False,250,17,https://www.tenegram.com/languages/ga
-ki,ki,Kikuyu,Gĩkũyũ,False,250,17,https://www.tenegram.com/languages/ki
-rn,rn,Kirundi,Ikirundi,False,250,17,https://www.tenegram.com/languages/rn
-lmo,lmo,Lombard,Lombard,False,250,17,https://www.tenegram.com/languages/lmo
-lg,lg,Luganda,Luganda,False,250,17,https://www.tenegram.com/languages/lg
-luo,luo,Luo,Dholuo,False,250,17,https://www.tenegram.com/languages/luo
-mt,mt,Maltese,Malti,False,250,17,https://www.tenegram.com/languages/mt
-nso,nso,Northern Sotho,Sesotho sa Leboa,False,250,17,https://www.tenegram.com/languages/nso
-no,no,Norwegian,Norsk,False,250,17,https://www.tenegram.com/languages/no
-om,om,Oromo,Afaan Oromoo,False,250,17,https://www.tenegram.com/languages/om
-rm,rm,Romansh,Rumantsch,False,250,17,https://www.tenegram.com/languages/rm
+yo,yo,Yoruba,Yorùbá,False,252,17,https://www.tenegram.com/languages/yo
+hy,hy,Armenian,Հայերեն,False,251,17,https://www.tenegram.com/languages/hy
+nah,nah,Nahuatl,Nāhuatl,False,251,17,https://www.tenegram.com/languages/nah
+bal,bal,Balochi,بلوچی,True,250,17,https://www.tenegram.com/languages/bal
+ht,ht,Haitian Creole,Kreyòl ayisyen,False,250,17,https://www.tenegram.com/languages/ht
+kk,kk,Kazakh,Қазақша,False,250,17,https://www.tenegram.com/languages/kk
+kok,kok,Konkani,कोंकणी,False,250,17,https://www.tenegram.com/languages/kok
+qu,qu,Quechua,Runasimi,False,250,17,https://www.tenegram.com/languages/qu
 sg,sg,Sango,Sängö,False,250,17,https://www.tenegram.com/languages/sg
-gd,gd,Scottish Gaelic,Gàidhlig,False,250,17,https://www.tenegram.com/languages/gd
-scn,scn,Sicilian,Sicilianu,False,250,17,https://www.tenegram.com/languages/scn
-sk,sk,Slovak,Slovenčina,False,250,17,https://www.tenegram.com/languages/sk
-so,so,Somali,Soomaali,False,250,17,https://www.tenegram.com/languages/so
-st,st,Southern Sotho,Sesotho,False,250,17,https://www.tenegram.com/languages/st
-sw,sw,Swahili,Kiswahili,False,250,17,https://www.tenegram.com/languages/sw
-ti,ti,Tigrinya,ትግርኛ,False,250,17,https://www.tenegram.com/languages/ti
-tr,tr,Turkish,Türkçe,False,250,17,https://www.tenegram.com/languages/tr
-uk,uk,Ukrainian,Українська,False,250,17,https://www.tenegram.com/languages/uk
-uz,uz,Uzbek,Oʻzbekcha,False,250,17,https://www.tenegram.com/languages/uz
-vec,vec,Venetian,Vèneto,False,250,17,https://www.tenegram.com/languages/vec
-wo,wo,Wolof,Wolof,False,250,17,https://www.tenegram.com/languages/wo
-yo,yo,Yoruba,Yorùbá,False,250,17,https://www.tenegram.com/languages/yo
-bal,bal,Balochi,بلوچی,True,249,17,https://www.tenegram.com/languages/bal
-ba,ba,Bashkir,Башҡортса,False,249,17,https://www.tenegram.com/languages/ba
-dv,dv,Dhivehi,ދިވެހި,True,249,17,https://www.tenegram.com/languages/dv
+tet,tet,Tetum,Tetun,False,250,17,https://www.tenegram.com/languages/tet
+yi,yi,Yiddish,ייִדיש,True,250,17,https://www.tenegram.com/languages/yi
+as,as,Assamese,অসমীয়া,False,249,17,https://www.tenegram.com/languages/as
 fj,fj,Fijian,Vosa Vakaviti,False,249,17,https://www.tenegram.com/languages/fj
-pap,pap,Papiamento,Papiamentu,False,249,17,https://www.tenegram.com/languages/pap
-tk,tk,Turkmen,Türkmençe,False,249,17,https://www.tenegram.com/languages/tk
-as,as,Assamese,অসমীয়া,False,248,17,https://www.tenegram.com/languages/as
-ay,ay,Aymara,Aymar aru,False,248,17,https://www.tenegram.com/languages/ay
-sat,sat,Santali,ᱥᱟᱱᱛᱟᱲᱤ,False,248,17,https://www.tenegram.com/languages/sat
-tg,tg,Tajik,Тоҷикӣ,False,248,17,https://www.tenegram.com/languages/tg
-tet,tet,Tetum,Tetun,False,248,17,https://www.tenegram.com/languages/tet
+ml,ml,Malayalam,മലയാളം,False,249,17,https://www.tenegram.com/languages/ml
+or,or,Odia,ଓଡ଼ିଆ,False,249,17,https://www.tenegram.com/languages/or
+mai,mai,Maithili,मैथिली,False,248,17,https://www.tenegram.com/languages/mai
+mni,mni,Manipuri,মৈতৈলোন্,False,248,17,https://www.tenegram.com/languages/mni
+mr,mr,Marathi,मराठी,False,248,17,https://www.tenegram.com/languages/mr
+ne,ne,Nepali,नेपाली,False,248,17,https://www.tenegram.com/languages/ne
+si,si,Sinhala,සිංහල,False,248,17,https://www.tenegram.com/languages/si
 bi,bi,Bislama,Bislama,False,247,17,https://www.tenegram.com/languages/bi
-kk,kk,Kazakh,Қазақша,False,247,17,https://www.tenegram.com/languages/kk
-kok,kok,Konkani,कोंकणी,False,247,17,https://www.tenegram.com/languages/kok
-ne,ne,Nepali,नेपाली,False,247,17,https://www.tenegram.com/languages/ne
-or,or,Odia,ଓଡ଼ିଆ,False,247,17,https://www.tenegram.com/languages/or
-te,te,Telugu,తెలుగు,False,247,17,https://www.tenegram.com/languages/te
 ur,ur,Urdu,اردو,True,247,17,https://www.tenegram.com/languages/ur
-ml,ml,Malayalam,മലയാളം,False,246,17,https://www.tenegram.com/languages/ml
 mi,mi,Maori,Te Reo Māori,False,246,17,https://www.tenegram.com/languages/mi
-mr,mr,Marathi,मराठी,False,246,17,https://www.tenegram.com/languages/mr
 sm,sm,Samoan,Gagana Samoa,False,246,17,https://www.tenegram.com/languages/sm
-mni,mni,Manipuri,মৈতৈলোন্,False,245,17,https://www.tenegram.com/languages/mni
-si,si,Sinhala,සිංහල,False,245,17,https://www.tenegram.com/languages/si
+ta,ta,Tamil,தமிழ்,False,246,17,https://www.tenegram.com/languages/ta
+bho,bho,Bhojpuri,भोजपुरी,False,245,17,https://www.tenegram.com/languages/bho
+gu,gu,Gujarati,ગુજરાતી,False,245,17,https://www.tenegram.com/languages/gu
+kn,kn,Kannada,ಕನ್ನಡ,False,245,17,https://www.tenegram.com/languages/kn
+ks,ks,Kashmiri,کٲشُر,True,245,17,https://www.tenegram.com/languages/ks
+pa,pa,Punjabi,ਪੰਜਾਬੀ,False,245,17,https://www.tenegram.com/languages/pa
 to,to,Tongan,Lea fakatonga,False,245,17,https://www.tenegram.com/languages/to
-mai,mai,Maithili,मैथिली,False,244,17,https://www.tenegram.com/languages/mai
-ht,ht,Haitian Creole,Kreyòl ayisyen,False,243,17,https://www.tenegram.com/languages/ht
-ko,ko,Korean,한국어,False,243,17,https://www.tenegram.com/languages/ko
-nah,nah,Nahuatl,Nāhuatl,False,243,17,https://www.tenegram.com/languages/nah
-qu,qu,Quechua,Runasimi,False,243,17,https://www.tenegram.com/languages/qu
-ta,ta,Tamil,தமிழ்,False,243,17,https://www.tenegram.com/languages/ta
-gu,gu,Gujarati,ગુજરાતી,False,242,17,https://www.tenegram.com/languages/gu
-ks,ks,Kashmiri,کٲشُر,True,242,17,https://www.tenegram.com/languages/ks
-pa,pa,Punjabi,ਪੰਜਾਬੀ,False,242,17,https://www.tenegram.com/languages/pa
-yi,yi,Yiddish,ייִדיש,True,242,17,https://www.tenegram.com/languages/yi
-bho,bho,Bhojpuri,भोजपुरी,False,241,17,https://www.tenegram.com/languages/bho
-kn,kn,Kannada,ಕನ್ನಡ,False,241,17,https://www.tenegram.com/languages/kn
-ug,ug,Uyghur,ئۇيغۇرچە,True,241,17,https://www.tenegram.com/languages/ug
-ky,ky,Kyrgyz,Кыргызча,False,239,17,https://www.tenegram.com/languages/ky
-bn,bn,Bengali,বাংলা,False,237,17,https://www.tenegram.com/languages/bn
-hi,hi,Hindi,हिन्दी,False,237,17,https://www.tenegram.com/languages/hi
-doi,doi,Dogri,डोगरी,False,236,17,https://www.tenegram.com/languages/doi
-jv,jv,Javanese,Basa Jawa,False,235,17,https://www.tenegram.com/languages/jv
-ace,ace,Acehnese,Acèh,False,234,17,https://www.tenegram.com/languages/ace
-mn,mn,Mongolian,Монгол,False,233,17,https://www.tenegram.com/languages/mn
-min,min,Minangkabau,Baso Minangkabau,False,231,17,https://www.tenegram.com/languages/min
-su,su,Sundanese,Basa Sunda,False,231,17,https://www.tenegram.com/languages/su
+ko,ko,Korean,한국어,False,244,17,https://www.tenegram.com/languages/ko
+ky,ky,Kyrgyz,Кыргызча,False,242,17,https://www.tenegram.com/languages/ky
+ug,ug,Uyghur,ئۇيغۇرچە,True,242,17,https://www.tenegram.com/languages/ug
+bn,bn,Bengali,বাংলা,False,240,17,https://www.tenegram.com/languages/bn
+hi,hi,Hindi,हिन्दी,False,240,17,https://www.tenegram.com/languages/hi
+doi,doi,Dogri,डोगरी,False,238,17,https://www.tenegram.com/languages/doi
+jv,jv,Javanese,Basa Jawa,False,236,17,https://www.tenegram.com/languages/jv
+ace,ace,Acehnese,Acèh,False,235,17,https://www.tenegram.com/languages/ace
+min,min,Minangkabau,Baso Minangkabau,False,234,17,https://www.tenegram.com/languages/min
+mn,mn,Mongolian,Монгол,False,234,17,https://www.tenegram.com/languages/mn
+su,su,Sundanese,Basa Sunda,False,234,17,https://www.tenegram.com/languages/su
+bug,bug,Buginese,Basa Ugi,False,233,17,https://www.tenegram.com/languages/bug
+ilo,ilo,Iloko,Ilokano,False,232,17,https://www.tenegram.com/languages/ilo
+id,id,Indonesian,Bahasa Indonesia,False,232,17,https://www.tenegram.com/languages/id
 ban,ban,Balinese,Basa Bali,False,230,17,https://www.tenegram.com/languages/ban
-ilo,ilo,Iloko,Ilokano,False,230,17,https://www.tenegram.com/languages/ilo
-id,id,Indonesian,Bahasa Indonesia,False,230,17,https://www.tenegram.com/languages/id
-bug,bug,Buginese,Basa Ugi,False,229,17,https://www.tenegram.com/languages/bug
-ceb,ceb,Cebuano,Cebuano,False,227,17,https://www.tenegram.com/languages/ceb
-hil,hil,Hiligaynon,Hiligaynon,False,227,17,https://www.tenegram.com/languages/hil
-ms,ms,Malay,Bahasa Melayu,False,227,17,https://www.tenegram.com/languages/ms
-hmn,hmn,Hmong,Hmoob,False,226,17,https://www.tenegram.com/languages/hmn
-war,war,Waray,Winaray,False,226,17,https://www.tenegram.com/languages/war
-wuu,wuu,Wu Chinese,吳語,False,226,17,https://www.tenegram.com/languages/wuu
-tl,tl,Filipino,Filipino,False,225,17,https://www.tenegram.com/languages/tl
-nan,nan,Min Nan,閩南語,False,220,17,https://www.tenegram.com/languages/nan
-zh,zh,Chinese (Simplified),简体中文,False,217,17,https://www.tenegram.com/languages/zh
+ceb,ceb,Cebuano,Cebuano,False,230,17,https://www.tenegram.com/languages/ceb
+hil,hil,Hiligaynon,Hiligaynon,False,230,17,https://www.tenegram.com/languages/hil
+ms,ms,Malay,Bahasa Melayu,False,230,17,https://www.tenegram.com/languages/ms
+hmn,hmn,Hmong,Hmoob,False,229,17,https://www.tenegram.com/languages/hmn
+wuu,wuu,Wu Chinese,吳語,False,229,17,https://www.tenegram.com/languages/wuu
+tl,tl,Filipino,Filipino,False,228,17,https://www.tenegram.com/languages/tl
+war,war,Waray,Winaray,False,228,17,https://www.tenegram.com/languages/war
+nan,nan,Min Nan,閩南語,False,222,17,https://www.tenegram.com/languages/nan
+zh,zh,Chinese (Simplified),简体中文,False,218,17,https://www.tenegram.com/languages/zh
 vi,vi,Vietnamese,Tiếng Việt,False,207,17,https://www.tenegram.com/languages/vi
-lo,lo,Lao,ລາວ,False,185,16,https://www.tenegram.com/languages/lo
+lo,lo,Lao,ລາວ,False,186,16,https://www.tenegram.com/languages/lo
 km,km,Khmer,ភាសាខ្មែរ,False,176,15,https://www.tenegram.com/languages/km
 my,my,Burmese,မြန်မာဘာသာ,False,132,12,https://www.tenegram.com/languages/my
+ast,ast,Asturian,Asturianu,False,119,17,https://www.tenegram.com/languages/ast
 haw,haw,Hawaiian,ʻŌlelo Hawaiʻi,False,119,17,https://www.tenegram.com/languages/haw
-sco,sco,Scots,Scots,False,118,17,https://www.tenegram.com/languages/sco
-se,se,Northern Sami,Davvisámegiella,False,117,17,https://www.tenegram.com/languages/se
-mfe,mfe,Mauritian Creole,Kreol morisien,False,116,17,https://www.tenegram.com/languages/mfe
-ast,ast,Asturian,Asturianu,False,115,17,https://www.tenegram.com/languages/ast
-br,br,Breton,Brezhoneg,False,115,17,https://www.tenegram.com/languages/br
-kea,kea,Cape Verdean Creole,Kabuverdianu,False,115,17,https://www.tenegram.com/languages/kea
-co,co,Corsican,Corsu,False,115,17,https://www.tenegram.com/languages/co
-pcm,pcm,Nigerian Pidgin,Naijá,False,115,17,https://www.tenegram.com/languages/pcm
-oc,oc,Occitan,Occitan,False,115,17,https://www.tenegram.com/languages/oc
-skr,skr,Saraiki,سرائیکی,True,115,17,https://www.tenegram.com/languages/skr
-zgh,zgh,Standard Moroccan Tamazight,ⵜⴰⵎⴰⵣⵉⵖⵜ,False,115,17,https://www.tenegram.com/languages/zgh
-ve,ve,Venda,Tshivenḓa,False,115,17,https://www.tenegram.com/languages/ve
-pt-br,pt-BR,Portuguese (Brazil),Português (Brasil),False,114,17,https://www.tenegram.com/languages/pt-br
-sc,sc,Sardinian,Sardu,False,114,17,https://www.tenegram.com/languages/sc
+mfe,mfe,Mauritian Creole,Kreol morisien,False,119,17,https://www.tenegram.com/languages/mfe
+se,se,Northern Sami,Davvisámegiella,False,119,17,https://www.tenegram.com/languages/se
+oc,oc,Occitan,Occitan,False,119,17,https://www.tenegram.com/languages/oc
+sco,sco,Scots,Scots,False,119,17,https://www.tenegram.com/languages/sco
+ve,ve,Venda,Tshivenḓa,False,119,17,https://www.tenegram.com/languages/ve
+kea,kea,Cape Verdean Creole,Kabuverdianu,False,118,17,https://www.tenegram.com/languages/kea
+pt-br,pt-BR,Portuguese (Brazil),Português (Brasil),False,118,17,https://www.tenegram.com/languages/pt-br
+nr,nr,Southern Ndebele,isiNdebele,False,118,17,https://www.tenegram.com/languages/nr
+co,co,Corsican,Corsu,False,117,17,https://www.tenegram.com/languages/co
+skr,skr,Saraiki,سرائیکی,True,117,17,https://www.tenegram.com/languages/skr
+sc,sc,Sardinian,Sardu,False,117,17,https://www.tenegram.com/languages/sc
+zgh,zgh,Standard Moroccan Tamazight,ⵜⴰⵎⴰⵣⵉⵖⵜ,False,117,17,https://www.tenegram.com/languages/zgh
+br,br,Breton,Brezhoneg,False,116,17,https://www.tenegram.com/languages/br
+pcm,pcm,Nigerian Pidgin,Naijá,False,116,17,https://www.tenegram.com/languages/pcm
 shn,shn,Shan,လိၵ်ႈတႆး,False,114,12,https://www.tenegram.com/languages/shn
-nr,nr,Southern Ndebele,isiNdebele,False,114,17,https://www.tenegram.com/languages/nr
-zh-hant,zh-Hant,Chinese (Traditional),繁體中文,False,102,17,https://www.tenegram.com/languages/zh-hant
-th,th,Thai,ไทย,False,75,12,https://www.tenegram.com/languages/th
+zh-hant,zh-Hant,Chinese (Traditional),繁體中文,False,105,17,https://www.tenegram.com/languages/zh-hant
+th,th,Thai,ไทย,False,76,12,https://www.tenegram.com/languages/th
 dz,dz,Dzongkha,རྫོང་ཁ,False,55,8,https://www.tenegram.com/languages/dz
 bo,bo,Tibetan,བོད་ཡིག,False,46,7,https://www.tenegram.com/languages/bo
