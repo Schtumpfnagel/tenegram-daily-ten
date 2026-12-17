@@ -6,7 +6,18 @@ authors:
   - family-names: "Bergström"
     given-names: "Mattias"
     affiliation: "Tenegram"
-version: "1.0.1"
+version: "1.0.0"
+doi: "10.5281/zenodo.25332013"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25332013"
+    description: "Zenodo archival DOI"
+  - type: doi
+    value: "10.6084/m9.figshare.35360467"
+    description: "Figshare archival DOI"
+  - type: url
+    value: "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten"
+    description: "Hugging Face dataset mirror"
 date-released: "2026-12-17"
 license: "CC-BY-4.0"
 url: "https://www.tenegram.com"
