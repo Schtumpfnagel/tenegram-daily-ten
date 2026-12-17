@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus"
+message: "If you use this dataset in research or software, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Bergström"
+    given-names: "Mattias"
+    affiliation: "Tenegram"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: "CC-BY-4.0"
+url: "https://www.tenegram.com"
+repository-code: "https://github.com/Schtumpfnagel/tenegram-daily-ten"
+keywords:
+  - multilingual
+  - microblog
+  - extreme-summarization
+  - constrained-generation
+  - low-resource-languages
+  - tenegram
