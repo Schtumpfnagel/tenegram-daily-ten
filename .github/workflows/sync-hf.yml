@@ -1,0 +1,35 @@
+name: Sync Dataset to Hugging Face
+
+on:
+  push:
+    branches:
+      - main
+  release:
+    types:
+      - published
+  workflow_dispatch:
+
+jobs:
+  sync-hf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload dataset files to Hugging Face Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          pip install --quiet huggingface_hub
+          python3 - << 'PYEOF'
+          import os
+          from huggingface_hub import HfApi
+
+          api = HfApi(token=os.environ["HF_TOKEN"].strip())
+          api.upload_folder(
+              folder_path=".",
+              repo_id="Schtumpfnagel/tenegram-daily-ten",
+              repo_type="dataset",
+              commit_message="Sync Tenegram Daily Ten corpus from GitHub",
+              ignore_patterns=[".git/**", ".github/**", ".zenodo.json"],
+          )
+          print("Synced Tenegram Daily Ten to Hugging Face.")
+          PYEOF
